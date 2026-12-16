@@ -1,0 +1,8 @@
+{
+  "name": "Democrate · Sanskar Global School",
+  "description": "Democrate — anonymous complaint platform for Sanskar Global School. Report concerns safely.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

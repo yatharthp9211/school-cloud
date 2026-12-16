@@ -1,0 +1,685 @@
+{
+  "users": [
+    [
+      "admin",
+      {
+        "id": "admin",
+        "name": "System Administrator",
+        "role": "admin",
+        "passwordHash": "$2a$08$hiMrWjrhz98MH8JC/ZGBS.MRZKJ8WV3r.pNuVSg9Y4pVEf/VF5B6q",
+        "class_name": "NA",
+        "section_name": "NA",
+        "subject": "NA",
+        "is_class_teacher": false,
+        "is_active": true,
+        "is_banned": false,
+        "false_count": 0,
+        "image": null
+      }
+    ],
+    [
+      "developer",
+      {
+        "id": "developer",
+        "name": "System Developer",
+        "role": "developer",
+        "passwordHash": "$2a$08$xg453k0FViFr.AZo8GUTo.sTFd2f9KOyADSjDtkBmzR4pZEvdTZim",
+        "class_name": "NA",
+        "section_name": "NA",
+        "subject": "Engineering",
+        "is_class_teacher": false,
+        "is_active": true,
+        "is_banned": false,
+        "false_count": 0,
+        "image": null
+      }
+    ]
+  ],
+  "complaints": [
+    [
+      "CMP-101",
+      {
+        "id": "CMP-101",
+        "anonymous_id": "anon-4821",
+        "author_id": "student1",
+        "text": "The water cooler on the second floor near the science lab has been leaking and is not dispensing clean drinking water.",
+        "category": "Infrastructure",
+        "target_teacher": null,
+        "verifier_teacher": "T-101",
+        "status": "published",
+        "created_at": "2026-09-28T10:15:00Z",
+        "is_private": false,
+        "is_false": false,
+        "student_up": 18,
+        "student_down": 1,
+        "teacher_up": 2,
+        "teacher_down": 0,
+        "class_group": "secondary"
+      }
+    ],
+    [
+      "CMP-102",
+      {
+        "id": "CMP-102",
+        "anonymous_id": "anon-7193",
+        "author_id": "student2",
+        "text": "Bullying behavior in the lunch cafeteria line during period 4. Repeated queue jumping and name-calling directed at junior students.",
+        "category": "Bullying",
+        "target_teacher": null,
+        "verifier_teacher": "T-102",
+        "status": "published",
+        "created_at": "2026-09-29T13:40:00Z",
+        "is_private": false,
+        "is_false": false,
+        "student_up": 24,
+        "student_down": 0,
+        "teacher_up": 1,
+        "teacher_down": 0,
+        "class_group": "secondary"
+      }
+    ],
+    [
+      "CMP-103",
+      {
+        "id": "CMP-103",
+        "anonymous_id": "anon-3312",
+        "author_id": "student1",
+        "text": "Requesting additional reference books, calculators, and past 5-year question papers in the library for upcoming exams.",
+        "category": "Academic",
+        "target_teacher": null,
+        "verifier_teacher": "T-101",
+        "status": "pending",
+        "created_at": "2026-10-01T09:00:00Z",
+        "is_private": false,
+        "is_false": false,
+        "student_up": 0,
+        "student_down": 0,
+        "teacher_up": 0,
+        "teacher_down": 0,
+        "class_group": "secondary"
+      }
+    ],
+    [
+      "CMP-104",
+      {
+        "id": "CMP-104",
+        "anonymous_id": "anon-9904",
+        "author_id": "student1",
+        "text": "Broken window latch in classroom 9-A rattles heavily during storms and poses a safety risk.",
+        "category": "Safety",
+        "target_teacher": null,
+        "verifier_teacher": "T-101",
+        "status": "resolved",
+        "created_at": "2026-09-20T11:00:00Z",
+        "is_private": false,
+        "is_false": false,
+        "student_up": 15,
+        "student_down": 0,
+        "teacher_up": 1,
+        "teacher_down": 0,
+        "class_group": "secondary"
+      }
+    ],
+    [
+      "CMP-105",
+      {
+        "id": "CMP-105",
+        "anonymous_id": "anon-4127",
+        "author_id": "student1",
+        "text": "The projector in room 302 has been broken for three days and we cannot view slides.",
+        "category": "Infrastructure",
+        "target_teacher": "T-101",
+        "verifier_teacher": "T-102",
+        "status": "published",
+        "created_at": "2026-10-03T14:14:17.575Z",
+        "is_private": false,
+        "is_false": false,
+        "student_up": 0,
+        "student_down": 0,
+        "teacher_up": 0,
+        "teacher_down": 0,
+        "class_group": "secondary"
+      }
+    ]
+  ],
+  "votes": [],
+  "ratings": [
+    [
+      "T-101:student1",
+      {
+        "teacherId": "T-101",
+        "studentId": "student1",
+        "rating": 5,
+        "tags": "Helpful,Clear,Fair",
+        "timestamp": "2026-10-03T15:03:03.110Z"
+      }
+    ],
+    [
+      "T-101:student2",
+      {
+        "teacherId": "T-101",
+        "studentId": "student2",
+        "rating": 5,
+        "tags": "Clear,Fair,Punctual",
+        "timestamp": "2026-10-03T15:03:03.111Z"
+      }
+    ],
+    [
+      "T-102:student1",
+      {
+        "teacherId": "T-102",
+        "studentId": "student1",
+        "rating": 4,
+        "tags": "Passionate,Empathetic",
+        "timestamp": "2026-10-03T15:03:03.111Z"
+      }
+    ],
+    [
+      "T-103:student2",
+      {
+        "teacherId": "T-103",
+        "studentId": "student2",
+        "rating": 5,
+        "tags": "Helpful,Passionate",
+        "timestamp": "2026-10-03T15:03:03.111Z"
+      }
+    ]
+  ],
+  "auditLogs": [
+    {
+      "id": 52,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T16:32:16.319Z"
+    },
+    {
+      "id": 51,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T16:25:11.162Z"
+    },
+    {
+      "id": 50,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T15:03:03.111Z"
+    },
+    {
+      "id": 49,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T15:03:03.111Z"
+    },
+    {
+      "id": 48,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T15:03:03.111Z"
+    },
+    {
+      "id": 47,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:56:20.395Z"
+    },
+    {
+      "id": 46,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:56:20.395Z"
+    },
+    {
+      "id": 45,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:56:20.395Z"
+    },
+    {
+      "id": 44,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:47.797Z"
+    },
+    {
+      "id": 43,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:47.797Z"
+    },
+    {
+      "id": 42,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:47.797Z"
+    },
+    {
+      "id": 41,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:29.064Z"
+    },
+    {
+      "id": 40,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:29.064Z"
+    },
+    {
+      "id": 39,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:55:29.063Z"
+    },
+    {
+      "id": 38,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:54:53.163Z"
+    },
+    {
+      "id": 37,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:54:53.163Z"
+    },
+    {
+      "id": 36,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:54:53.162Z"
+    },
+    {
+      "id": 35,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:52:50.801Z"
+    },
+    {
+      "id": 34,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:52:50.801Z"
+    },
+    {
+      "id": 33,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:52:50.801Z"
+    },
+    {
+      "id": 32,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:26.405Z"
+    },
+    {
+      "id": 31,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:26.405Z"
+    },
+    {
+      "id": 30,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:26.404Z"
+    },
+    {
+      "id": 29,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:08.731Z"
+    },
+    {
+      "id": 28,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "target_id": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:08.731Z"
+    },
+    {
+      "id": 27,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "target_id": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:21:08.731Z"
+    },
+    {
+      "id": 26,
+      "user_id": "admin",
+      "action": "account_enabled",
+      "target": "student2",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:20:13.286Z"
+    },
+    {
+      "id": 25,
+      "user_id": "admin",
+      "action": "account_disabled",
+      "target": "student2",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:20:13.268Z"
+    },
+    {
+      "id": 24,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:20:13.249Z"
+    },
+    {
+      "id": 23,
+      "user_id": "admin",
+      "action": "complaint_resolved",
+      "target": "CMP-101",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:19:51.476Z"
+    },
+    {
+      "id": 22,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:19:51.413Z"
+    },
+    {
+      "id": 21,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:28.823Z"
+    },
+    {
+      "id": 20,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:28.823Z"
+    },
+    {
+      "id": 19,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:28.823Z"
+    },
+    {
+      "id": 18,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:19.758Z"
+    },
+    {
+      "id": 17,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:14.066Z"
+    },
+    {
+      "id": 16,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:14.066Z"
+    },
+    {
+      "id": 15,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:15:14.066Z"
+    },
+    {
+      "id": 14,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:56.284Z"
+    },
+    {
+      "id": 13,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:46.366Z"
+    },
+    {
+      "id": 12,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:38.579Z"
+    },
+    {
+      "id": 11,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:38.579Z"
+    },
+    {
+      "id": 10,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:38.579Z"
+    },
+    {
+      "id": 9,
+      "user_id": "T-102",
+      "action": "complaint_verified",
+      "target": "CMP-105",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:35.031Z"
+    },
+    {
+      "id": 8,
+      "user_id": "T-102",
+      "action": "login_success",
+      "target": "T-102",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:35.013Z"
+    },
+    {
+      "id": 7,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-105",
+      "details": "category=Infrastructure private=false",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:17.575Z"
+    },
+    {
+      "id": 6,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:17.557Z"
+    },
+    {
+      "id": 5,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:14:06.889Z"
+    },
+    {
+      "id": 4,
+      "user_id": "student1",
+      "action": "login_success",
+      "target": "student1",
+      "details": null,
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:13:53.910Z"
+    },
+    {
+      "id": 3,
+      "user_id": "T-101",
+      "action": "complaint_verified",
+      "target": "CMP-101",
+      "details": "verified by teacher",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:13:39.571Z"
+    },
+    {
+      "id": 2,
+      "user_id": "student1",
+      "action": "complaint_created",
+      "target": "CMP-101",
+      "details": "category=Infrastructure",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:13:39.571Z"
+    },
+    {
+      "id": 1,
+      "user_id": "admin",
+      "action": "login_success",
+      "target": "admin",
+      "details": "system initialization",
+      "ip_address": "127.0.0.1",
+      "timestamp": "2026-10-03T14:13:39.571Z"
+    }
+  ],
+  "complaintSeq": 106
+}
